@@ -1,4 +1,4 @@
-Rough plan of experimentation/implementation:
+## Rough plan of experimentation/implementation:
 
 ✅ = done, 📝 = work in progress, 💭 = still to be done
 
@@ -12,3 +12,9 @@ Rough plan of experimentation/implementation:
 💭 Implement sample upload via DMA  
 💭 Investigate moving GPIOs to free up I2S pins for better audio output quality via external DAC  
 💭 Design release candidate PCB  
+
+## Known issues
+
+* The GPIO header does not give enough clearance for the Raspberry Pi when plugged directly in. A ribbon cable must be used instead. This should be fixed in a later PCB revision
+* There might not be enough GPIO pins to handle proper DMA
+* The I2S GPIO pins are used, preventing the use of a high quality external DAC
