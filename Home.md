@@ -15,6 +15,6 @@
 
 ## Known issues
 
-* The GPIO header does not give enough clearance for the Raspberry Pi when plugged directly in. A ribbon cable must be used instead. This should be fixed in a later PCB revision
+* The GPIO header does not give enough clearance for the Raspberry Pi when plugged directly in via straight headers. A ribbon cable must be used instead, or a pair of right-angle headers
 * There might not be enough GPIO pins to handle proper DMA
 * The I2S GPIO pins are used, preventing the use of a high quality external DAC
