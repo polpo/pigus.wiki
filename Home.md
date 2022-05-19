@@ -3,9 +3,9 @@
 ✅ = done, 📝 = work in progress, 💭 = still to be done
 
 ✅ Design prototype PCB, with level shifters and lines for IRQ and DMA  
-📝 Source parts & build prototype PCB  
-💭 Run RPiISA code on Linux on prototype PCB, validating level shifters, changing design/bodging as needed  
-💭 Port RPiISA code to [Circle](https://github.com/rsta2/circle), using PWM audio out  
+✅ Source parts & build prototype PCB  
+✅ Run RPiISA code on Linux on prototype PCB, validating level shifters, changing design/bodging as needed  
+📝 Port RPiISA code to [Circle](https://github.com/rsta2/circle), using PWM audio out  
 💭 Extract [GUS emulation code from DOSBox](https://github.com/dosbox-staging/dosbox-staging/blob/main/src/hardware/gus.cpp)  
 💭 Implement port-only emulation  
 💭 Implement IRQs  
