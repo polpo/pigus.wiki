@@ -6,15 +6,16 @@
 ✅ Source parts & build prototype PCB  
 ✅ Run RPiISA code on Linux on prototype PCB, validating level shifters, changing design/bodging as needed  
 ✅ Port RPiISA code to [Circle](https://github.com/rsta2/circle), using PWM audio out  
-📝 Extract [GUS emulation code from DOSBox](https://github.com/dosbox-staging/dosbox-staging/blob/main/src/hardware/gus.cpp)  
-💭 Implement port-only emulation  
-💭 Implement IRQs  
+✅ Extract [GUS emulation code from DOSBox](https://github.com/dosbox-staging/dosbox-staging/blob/main/src/hardware/gus.cpp)  
+✅ Implement port-only emulation  
+📝 Implement IRQs  
 💭 Implement sample upload via DMA  
 💭 Investigate moving GPIOs to free up I2S pins for better audio output quality via external DAC  
 💭 Design release candidate PCB  
 
 ## Known issues
 
+* DOSBox's GUS emulation faithfully reproduces sample rate drop when going above 14 channels, and my code assumes a constant 44.1KHz
 * The GPIO header does not give enough clearance for the Raspberry Pi when plugged directly in via straight headers. A ribbon cable must be used instead, or a pair of right-angle headers
 * There might not be enough GPIO pins to handle proper DMA
 * The I2S GPIO pins are used, preventing the use of a high quality external DAC
