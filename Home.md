@@ -8,8 +8,8 @@
 ✅ Port RPiISA code to [Circle](https://github.com/rsta2/circle), using PWM audio out  
 ✅ Extract [GUS emulation code from DOSBox](https://github.com/dosbox-staging/dosbox-staging/blob/main/src/hardware/gus.cpp)  
 ✅ Implement port-only emulation  
-📝 Implement IRQs  
-💭 Implement sample upload via DMA  
+✅ Implement IRQs  
+📝 Implement sample upload via DMA  
 💭 Investigate moving GPIOs to free up I2S pins for better audio output quality via external DAC  
 💭 Design release candidate PCB  
 
