@@ -6,7 +6,7 @@
 
 ✅ Design prototype PCB  
 ✅ Source parts & build prototype PCB  
-✅ Create ISA bus interface code in PIO 
+✅ Create ISA bus interface code in PIO  
 ✅ Copy over GUS emulation code from `sw/` directory and adapt to PIO programming model  
 ✅ Implement port-only emulation of GUS  
 ✅ Optimize GUS emulation to achieve 14 channels at 44.1KHz audio output  
